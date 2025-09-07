@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Information Technology Hub</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <!-- AOS CSS -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      scroll-behavior: smooth;
+      background: #0d1117;
+      color: #e0e0e0;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: linear-gradient(to right, #0d1b2a, #1c2e4c);
+      box-shadow: 0 4px 8px rgba(0,0,0,0.6);
+    }
+    .navbar-brand {
+      font-weight: bold;
+      font-size: 1.5rem;
+      letter-spacing: 1px;
+      color: #ffffff !important;
+    }
+    .nav-link {
+      font-weight: 500;
+      color: #f1f1f1 !important;
+      transition: color 0.3s ease;
+    }
+    .nav-link:hover {
+      color: #ffeb3b !important;
+    }
+
+    /* Hero Section with background image */
+    #home {
+      background: 
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+        url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1950&q=80') center/cover no-repeat;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+      padding: 20px;
+    }
+    #home h1 {
+      font-size: 3.2rem;
+      font-weight: bold;
+    }
+    #home p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+    /* Section Titles */
+    .section-title {
+      text-align: center;
+      margin-bottom: 50px;
+      font-weight: bold;
+      font-size: 2rem;
+      color: #4dabf7;
+    }
+
+    /* About */
+    #about {
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      padding: 80px 0;
+      color: #e0e0e0;
+    }
+
+    /* Services */
+    #services {
+      background: linear-gradient(135deg, #1c1c1c, #2a2a2a, #000000);
+      padding: 80px 0;
+      color: #f5f5f5;
+    }
+
+    /* Cards */
+    .card {
+      background: #1f1f1f;
+      color: #e0e0e0;
+      border: none;
+      border-radius: 15px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.6);
+      transition: all 0.4s ease-in-out;
+    }
+    .card:hover {
+      transform: translateY(-10px) scale(1.03);
+      box-shadow: 0 12px 25px rgba(0,0,0,0.8);
+    }
+    .card i {
+      transition: transform 0.4s;
+    }
+    .card:hover i {
+      transform: rotate(15deg) scale(1.1);
+    }
+
+    /* Buttons */
+    .btn-primary {
+      background: linear-gradient(to right, #1976d2, #0d47a1);
+      border: none;
+      border-radius: 30px;
+      padding: 10px 25px;
+      font-weight: 500;
+      transition: 0.3s;
+      color: #fff;
+    }
+    .btn-primary:hover {
+      transform: scale(1.08);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.6);
+    }
+
+    /* Contact */
+    #contact {
+      background: radial-gradient(circle at bottom right, #0d1b2a, #000000);
+      color: white;
+      padding: 80px 0;
+    }
+    #contact .card {
+      background: #1a1a1a;
+      color: #e0e0e0;
+      border-radius: 15px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.5);
+    }
+
+    /* Footer */
+    footer {
+      background: #0d1b2a;
+      color: #ffffff;
+      text-align: center;
+      padding: 20px 0;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">TechInfinity Hardware & Software Solutions</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Home -->
+  <section id="home">
+    <h1 data-aos="fade-down">Welcome to Information Technology Hub</h1>
+    <p data-aos="fade-up" data-aos-delay="300">Your trusted source for Hardware & Software knowledge</p>
+    <a href="#about" class="btn btn-primary mt-3" data-aos="zoom-in" data-aos-delay="600">Discover More</a>
+  </section>
+
+ <!-- About -->
+<section id="about">
+  <div class="container">
+    <h2 class="section-title" data-aos="fade-up">About Us</h2>
+    <div class="row align-items-center">
+      <div class="col-md-6 mb-4 mb-md-0" data-aos="fade-right">
+        <img src="img.jpg" 
+             alt="About IT Hub" 
+             class="img-fluid rounded shadow" 
+             style="width:100%; max-height:400px; object-fit:cover;">
+      </div>
+      <div class="col-md-6" data-aos="fade-left">
+        <p><b>Information Technology Hub</b> is your professional platform to learn, explore, and master IT essentials:</p>
+        <ul class="list-unstyled">
+          <li>⚡ High-performance hardware: CPUs, RAM, GPUs</li>
+          <li>💻 Core software: Operating Systems & Programming</li>
+          <li>☁️ Future-ready: Cloud Computing & Artificial Intelligence</li>
+          <li>🔒 Security: Cybersecurity tools & techniques</li>
+        </ul>
+        <p>Our mission: making IT simple, accessible, and career-focused for learners and professionals worldwide.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Services -->
+  <section id="services">
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-up">Our Services</h2>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3" data-aos="zoom-in">
+          <div class="card p-4 text-center">
+            <i class="fas fa-microchip fa-3x text-primary mb-3"></i>
+            <h5>Hardware Insights</h5>
+            <p>Deep dive into CPUs, RAM, storage, GPUs & cooling systems.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="200">
+          <div class="card p-4 text-center">
+            <i class="fas fa-code fa-3x text-success mb-3"></i>
+            <h5>Software Solutions</h5>
+            <p>Explore programming languages, OS, databases, and security.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="400">
+          <div class="card p-4 text-center">
+            <i class="fas fa-cloud fa-3x text-info mb-3"></i>
+            <h5>Cloud & AI</h5>
+            <p>Learn cloud infrastructure, AI tools & machine learning models.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="600">
+          <div class="card p-4 text-center">
+            <i class="fas fa-handshake fa-3x text-warning mb-3"></i>
+            <h5>Guidance & Support</h5>
+            <p>Mentorship, training & career advice for IT learners & pros.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="container">
+      <h2 class="section-title text-white" data-aos="fade-up">Get in Touch</h2>
+      <div class="row justify-content-center">
+        <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
+          <div class="card p-4">
+            <form>
+              <div class="mb-3">
+                <label class="form-label">Name</label>
+                <input type="text" class="form-control" placeholder="Your Name">
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Email</label>
+                <input type="email" class="form-control" placeholder="Your Email">
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Message</label>
+                <textarea rows="4" class="form-control" placeholder="Your Message"></textarea>
+              </div>
+              <button class="btn btn-primary w-100">Send Message</button>
+            </form>
+          </div>
+          <div class="text-center mt-4 text-white">
+            <p><i class="fas fa-envelope">akpmkp8@gmail.com</i> </p>
+            <p><i class="fas fa-phone"></i> +91 8077979732</p>
+            <p><i class="fas fa-map-marker-alt"></i> 17 preet vihar niranjanpur dehradun</p>
+            <div class="d-flex justify-content-center gap-3 mt-3">
+              <a href="#" class="text-white"><i class="fab fa-facebook fa-2x"></i></a>
+              <a href="#" class="text-white"><i class="fab fa-x-twitter fa-2x"></i></a>
+              <a href="https://www.instagram.com/the_manish_paswan?igsh=NzhndWIzc3NlODRz" class="text-white"><i class="fab fa-instagram fa-2x"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Information Technology Hub | Designed with ❤️ for TechInfinity Hardware & software solutions</p>
+  </footer>
+
+  <!-- JS -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"></script>
+  <!-- AOS JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true
+    });
+  </script>
+</body>
+</html>
